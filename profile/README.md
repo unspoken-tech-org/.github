@@ -1,8 +1,6 @@
-# Unspoken Tech Org
-
-> Production-grade engineering tools for device repair workshops —
-> Java/Spring Boot backends and cross-platform Flutter apps,
-> built for on-premise deployment.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/unspoken-tech-org/.github/main/assets/readme-banner.png" alt="Unspoken Tech Org" width="800">
+</p>
 
 ## About
 
